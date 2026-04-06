@@ -1,0 +1,11 @@
+{
+  "name": "tictactoe-backend",
+  "scripts": {
+    "build": "npx tsc && cp node_modules/nakama-runtime/index.d.ts dist/",
+    "dev": "npx tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "nakama-runtime": "^1.22.0"
+  }
+}
